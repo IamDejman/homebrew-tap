@@ -1,8 +1,8 @@
 class AiWrappedYear < Formula
   desc "Your year with AI coding tools, as a story you can share"
   homepage "https://aiyearwrapped.com/"
-  url "https://registry.npmjs.org/ai-wrapped-year/-/ai-wrapped-year-0.4.1.tgz"
-  sha256 "0fbd4e6769d1dc985c5e6d0db848993799e2b07a5de28dc437beb46c9cf03282"
+  url "https://registry.npmjs.org/ai-wrapped-year/-/ai-wrapped-year-0.4.2.tgz"
+  sha256 "0039d7ae2ff874e9ba0bffdc840b4a1e2358dd0240dc821f10935d9f4601edc2"
   license "MIT"
 
   depends_on "node"
